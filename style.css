@@ -1,0 +1,309 @@
+
+
+/* =========================================
+   1. ROOT VARIABLES (LIGHT THEME)
+========================================= */
+
+:root {
+    --bg: #F9FAFB;
+    --card: #FFFFFF;
+    --text: #111827;
+    --muted: #6B7280;
+    --accent: #06B6D4;
+    --border: #E5E7EB;
+}
+
+
+/* =========================================
+   2. DARK THEME VARIABLES (CYBER CYAN)
+========================================= */
+
+[data-theme="dark"] {
+    --bg: #111827;
+    --card: #1F2937;
+    --text: #F9FAFB;
+    --muted: #9CA3AF;
+    --accent: #06B6D4;
+    --border: #374151;
+}
+
+
+
+/* =========================================
+   3. GLOBAL RESET & BASIC STYLING
+========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    font: inherit;
+}
+
+
+/* =========================================
+   4. COMMON SECTION STYLING
+========================================= */
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 28px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 4px;
+    background: var(--accent);
+    margin-top: 6px;
+    border-radius: 2px;
+}
+
+
+/* =========================================
+   5. NAVIGATION BAR
+========================================= */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 5%;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--accent);
+}
+
+.links {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+.links a:hover {
+    color: var(--accent);
+}
+
+.icon-btn {
+    background: none;
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 5px 10px;
+}
+
+#menu {
+    display: none;
+}
+
+
+/* =========================================
+   6. HERO SECTION
+========================================= */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 6vw, 3.4rem);
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero p {
+    color: var(--muted);
+    margin: 14px 0 24px;
+    max-width: 560px;
+}
+
+
+/* =========================================
+   7. BUTTONS
+========================================= */
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    padding: 11px 24px;
+    border-radius: 8px;
+    border: none;
+    margin-right: 10px;
+}
+
+.btn.alt {
+    background: none;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+}
+
+
+/* =========================================
+   8. PROJECTS SECTION & CARDS
+========================================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+.tag {
+    display: inline-block;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 2px 12px;
+    font-size: .8rem;
+    margin: 10px 6px 0 0;
+}
+
+
+/* =========================================
+   9. SKILLS SECTION & PROGRESS BARS
+========================================= */
+.bar {
+    margin-bottom: 16px;
+}
+
+.bar div {
+    display: flex;
+    justify-content: space-between;
+    font-size: .95rem;
+}
+
+.track {
+    height: 9px;
+    background: var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.fill {
+    height: 100%;
+    width: 0;
+    background: var(--accent);
+    border-radius: 6px;
+    transition: width 1.2s;
+}
+
+
+/* =========================================
+   10. CONTACT FORM
+========================================= */
+form {
+    display: grid;
+    gap: 14px;
+    max-width: 520px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--text);
+    font: inherit;
+}
+
+.msg {
+    font-size: .9rem;
+    min-height: 20px;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+}
+
+
+/* =========================================
+   12. RESPONSIVE DESIGN (MOBILE)
+========================================= */
+@media (max-width: 700px) {
+
+    #menu {
+        display: block;
+    }
+
+    .links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--card);
+        flex-direction: column;
+        padding: 18px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .links.open {
+        display: flex;
+    }
+}

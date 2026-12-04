@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================================
+         1. BASIC HTML SETTINGS
+    ========================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Sanjeet | Portfolio</title>
+
+
+    <!-- =========================================
+         2. CSS FILE LINK
+    ========================================== -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         3. NAVIGATION BAR
+    ========================================== -->
+
+    <nav>
+
+        <a href="#home" class="logo">Sanjeetcore</a>
+
+        <div class="links" id="links">
+
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+
+            <button class="icon-btn" id="theme" aria-label="Toggle theme">
+                🌙
+            </button>
+
+        </div>
+
+        <button class="icon-btn" id="menu" aria-label="Menu">
+            ☰
+        </button>
+
+    </nav>
+
+
+    <!-- =========================================
+         4. HERO SECTION
+    ========================================== -->
+
+    <section class="hero" id="home">
+
+        <h1>Hi, I'm <span>Sanjeet</span></h1>
+
+        <h3 id="typing" style="min-height:1.6em"></h3>
+
+        <p>
+           B.Tech CSE student who enjoys building clean, responsive web pages
+            and learning backend development with Java and want to grow as a backend developer.
+        </p>
+
+        <div>
+
+            <a href="#projects" class="btn">View Projects</a>
+
+            <a href="#contact" class="btn alt">Contact Me</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         5. ABOUT ME SECTION
+    ========================================== -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a B.Tech Computer Science Engineering student at
+            Greater Noida Institute of Technology (GGSIPU).
+            I have learned HTML, CSS and JavaScript basics,
+            and completed an NPTEL DBMS course.
+            I am looking for an internship where I can grow
+            as a Java / backend developer.
+        </p>
+
+    </section>
+
+
+    <!-- =========================================
+         6. SKILLS SECTION
+    ========================================== -->
+
+    <section id="skills">
+
+        <h2>Skills</h2>
+
+        <div id="bars"></div>
+
+    </section>
+
+
+    <!-- =========================================
+         7. PROJECTS SECTION
+    ========================================== -->
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="grid">
+
+            <!-- Project 1: GENFLIX -->
+
+            <div class="card">
+
+                <h3>GENFLIX</h3>
+
+                <p>
+                    Netflix-style landing page with a movie poster background,
+                    sign-in button and email sign-up section,
+                    hosted on GitHub.
+                </p>
+
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+
+                <p style="margin-top:14px">
+
+                    <a href="https://github.com/sanjeetcore/GENFLIX"
+                       target="_blank"
+                       rel="noopener"
+                       style="color:var(--accent);font-weight:600">
+
+                        View on GitHub →
+
+                    </a>
+
+                </p>
+
+            </div>
+
+
+            <!-- Project 2: Portfolio -->
+
+            <div class="card">
+
+                <h3>This Portfolio</h3>
+
+                <p>
+                    Responsive portfolio with dark mode,
+                    animated skill bars and form validation.
+                </p>
+
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         8. CONTACT SECTION
+    ========================================== -->
+
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <!-- Contact Form -->
+
+        <form id="form" novalidate>
+
+            <input id="name" placeholder="Your name">
+
+            <input id="email" type="email" placeholder="Your email">
+
+            <textarea id="text" rows="4" placeholder="Your message"></textarea>
+
+            <button class="btn" type="submit">
+                Send Message
+            </button>
+
+            <div class="msg" id="msg"></div>
+
+        </form>
+
+
+        <!-- Contact Links -->
+
+        <p style="margin-top:20px;color:var(--muted)">
+
+            <a href="mailto:codersanjeet07@gmail.com">
+                codersanjeet07@gmail.com
+            </a>
+
+            ·
+
+            <a href="https://github.com/sanjeetcore"
+               target="_blank"
+               rel="noopener">
+                GitHub
+            </a>
+
+            ·
+
+            <a href="https://www.linkedin.com/in/sanjeet-03895a35b/"
+               target="_blank"
+               rel="noopener">
+                LinkedIn
+            </a>
+
+        </p>
+
+    </section>
+
+
+    <!-- =========================================
+         9. FOOTER
+    ========================================== -->
+
+    <footer>
+
+        © 2026 Sanjeet. Built with HTML, CSS and JavaScript.
+
+    </footer>
+
+
+    <!-- =========================================
+         10. JAVASCRIPT FILE LINK
+    ========================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
